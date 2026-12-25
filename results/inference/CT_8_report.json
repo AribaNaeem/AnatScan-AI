@@ -1,0 +1,15 @@
+{
+  "patient": "CT_8",
+  "modality": "CT",
+  "model": "combined",
+  "slices": 123,
+  "selected_slices": [
+    80,
+    91,
+    72
+  ],
+  "max_area_cm2": 249.4616796875,
+  "estimated_scan_volume_ml": 1755.7407253480465,
+  "predicted_boundary_foreground": true,
+  "inference_seconds": 2.4983829120001246
+}

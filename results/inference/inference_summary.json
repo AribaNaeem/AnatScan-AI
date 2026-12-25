@@ -1,0 +1,32 @@
+[
+  {
+    "patient": "CT_8",
+    "modality": "CT",
+    "model": "combined",
+    "slices": 123,
+    "selected_slices": [
+      80,
+      91,
+      72
+    ],
+    "max_area_cm2": 249.4616796875,
+    "estimated_scan_volume_ml": 1755.7407253480465,
+    "predicted_boundary_foreground": true,
+    "inference_seconds": 2.4983829120001246
+  },
+  {
+    "patient": "MR_8",
+    "modality": "MR",
+    "model": "MR",
+    "slices": 32,
+    "selected_slices": [
+      24,
+      20,
+      22
+    ],
+    "max_area_cm2": 262.8965148925781,
+    "estimated_scan_volume_ml": 1915.960805938904,
+    "predicted_boundary_foreground": true,
+    "inference_seconds": 0.6576442310001767
+  }
+]

@@ -1,0 +1,50 @@
+project:
+  name: AnatoScan AI
+  seed: 42
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits_dir: data/splits
+  modality: combined
+  target_organ: liver
+  mri_sequence: T2SPIR
+  max_ct_patients: 5
+  max_mri_patients: 5
+  max_slices_per_patient: 40
+  image_size: [128, 128]
+  train_ratio: 0.6
+  val_ratio: 0.2
+  test_ratio: 0.2
+  ct_window: [-150, 250]
+
+model:
+  name: mini_unet
+  in_channels: 1
+  out_channels: 1
+  features: [16, 32]
+  bottleneck_channels: 64
+  dropout: 0.1
+
+training:
+  epochs: 5
+  batch_size: 4
+  learning_rate: 0.001
+  optimizer: AdamW
+  loss: dice_bce
+  device: cpu
+  cpu_threads: 2
+  num_workers: 0
+  mixed_precision: false
+
+inference:
+  threshold: 0.5
+  top_k_slices: 3
+  coverage_weight: 0.5
+  confidence_weight: 0.3
+  quality_weight: 0.2
+
+output:
+  checkpoints: checkpoints
+  results: results
+  logs: logs

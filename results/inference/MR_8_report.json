@@ -1,0 +1,15 @@
+{
+  "patient": "MR_8",
+  "modality": "MR",
+  "model": "MR",
+  "slices": 32,
+  "selected_slices": [
+    24,
+    20,
+    22
+  ],
+  "max_area_cm2": 262.8965148925781,
+  "estimated_scan_volume_ml": 1915.960805938904,
+  "predicted_boundary_foreground": true,
+  "inference_seconds": 0.6576442310001767
+}
